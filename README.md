@@ -30,7 +30,7 @@ Single file, zero external dependencies — Python 3.8+ and the standard library
 
 ```bash
 # Basic recon
-python3 kev_scanner.py fci.sohag-univ.edu.eg
+python3 kev_scanner.py https://target.example
 
 # Full target with KEV CSV
 python3 kev_scanner.py https://target.example --kev-csv known_exploited_vulnerabilities.csv
